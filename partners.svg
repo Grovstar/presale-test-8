@@ -1,0 +1,19 @@
+<svg width="900" height="80" viewBox="0 0 900 80" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="900" height="80" fill="none"/>
+<g fill="#E9EEFf" fill-opacity="0.92" font-family="system-ui,Segoe UI,Roboto" font-weight="800">
+  <g transform="translate(40,18)">
+    <circle cx="20" cy="22" r="18" fill="#21C55D" fill-opacity="0.95"/>
+    <path d="M14 28c10 3 18-5 18-14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="50" y="30" font-size="22">CoinGecko</text>
+  </g>
+  <g transform="translate(330,18)">
+    <path d="M20 4c10 0 18 8 18 18s-8 18-18 18S2 32 2 22 10 4 20 4z" fill="#E9EEFf" fill-opacity="0.18" stroke="#E9EEFf" stroke-opacity="0.55" stroke-width="2"/>
+    <path d="M18 12c4 0 6 2 6 6v14" stroke="#E9EEFf" stroke-width="4" stroke-linecap="round"/>
+    <text x="50" y="30" font-size="22">CoinMarketCap</text>
+  </g>
+  <g transform="translate(670,18)">
+    <path d="M20 6l16 16-16 16L4 22 20 6z" fill="#FFB100"/>
+    <text x="50" y="30" font-size="22" fill="#FFB100">BINANCE</text>
+  </g>
+</g>
+</svg>
